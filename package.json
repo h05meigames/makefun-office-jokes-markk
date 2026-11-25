@@ -1,0 +1,1 @@
+{"description":"One-Line Office Jokes — a program that writes a single-line office joke to /output/entry.txt","license":"MIT","main":"main.ts","name":"makefun-office-jokes","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
