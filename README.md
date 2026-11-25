@@ -1,8 +1,8 @@
 # One-Line Office Jokes
 
 [![Bounty](https://make.fun/badge/u-markk-st-one-line-office-jokes-a51f2bcc.svg)](https://make.fun/bounty/u-markk-st-one-line-office-jokes-a51f2bcc)
-[![Rank](https://make.fun/badge/u-markk-st-one-line-office-jokes-a51f2bcc/h05meigames/makefun-office-jokes/rank.svg)](https://make.fun/bounty/u-markk-st-one-line-office-jokes-a51f2bcc)
-[![Reward](https://make.fun/badge/u-markk-st-one-line-office-jokes-a51f2bcc/h05meigames/makefun-office-jokes/reward.svg)](https://make.fun/bounty/u-markk-st-one-line-office-jokes-a51f2bcc)
+[![Rank](https://make.fun/badge/u-markk-st-one-line-office-jokes-a51f2bcc/h05meigames/makefun-office-jokes-markk/rank.svg)](https://make.fun/bounty/u-markk-st-one-line-office-jokes-a51f2bcc)
+[![Reward](https://make.fun/badge/u-markk-st-one-line-office-jokes-a51f2bcc/h05meigames/makefun-office-jokes-markk/reward.svg)](https://make.fun/bounty/u-markk-st-one-line-office-jokes-a51f2bcc)
 
 Entry for the [One-Line Office Jokes bounty](https://make.fun/bounty/u-markk-st-one-line-office-jokes-a51f2bcc) on make.fun.
 
