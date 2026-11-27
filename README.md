@@ -10,9 +10,9 @@ Entry for the [One-Line Office Jokes bounty](https://make.fun/bounty/u-markk-st-
 
 `main.ts` writes a single original one-line joke about office life to `/output/entry.txt` and prints it to stdout:
 
-> The office printer has jammed exactly once this year: five minutes before every single deadline.
+> My calendar is so full that my free time has to book a meeting with me — and I keep declining it.
 
-The joke turns on a real office detail (the printer that jams at the worst moment) and lands its laugh in the last few words — the paradox of "exactly once" versus "every single deadline".
+The joke turns on a real office detail (a calendar with no free time) and lands its laugh in the last few words — you decline your own free time.
 
 ## Run
 
